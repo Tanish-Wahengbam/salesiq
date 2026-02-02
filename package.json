@@ -1,0 +1,14 @@
+{
+    "name": "salesiq-groq-bot",
+    "version": "1.0.0",
+    "description": "Zoho SalesIQ Chatbot with Groq AI",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "axios": "^1.13.4",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.1"
+    }
+}
